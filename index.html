@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+  <html lang="fr">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>VIP NUMBERS | Premium Catalog</title>
+      <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+      <style>
+          :root {
+              --bg: #05050f;
+            --surface: #0c0c1e;
+            --primary: #00f2ff;
+            --primary-dim: rgba(0, 242, 255, 0.1);
+            --text: #ffffff;
+                          --text-muted: #8b8b9d;
+            --border: rgba(255, 255, 255, 0.05);
+            --card-bg: linear-gradient(145deg, #0f0f2d, #08081a);
+}
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+                      background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Space Grotesk', sans-serif;
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 10% 10%, #1a1a40 0%, transparent 40%),
+                                           radial-gradient(circle at 90% 90%, #001a1a 0%, transparent 40%);
+}
+        nav {
+                      padding: 30px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+}
+        .logo {
+                      font-family: 'Syncopate', sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            letter-spacing: 5px;
+}
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a {
+                      color: var(--text-muted);
+            text-decoration: none;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+}
+        .nav-links a:hover { color: var(--primary); }
+        .btn-contact {
+                      background: var(--primary);
+            color: #000;
+            padding: 10px 25px;
+            border-radius: 4px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 12px;
+}
+        .hero {
+                      padding: 80px 5% 40px;
+            text-align: center;
+        }
+        .hero h1 {
+                      font-family: 'Syncopate', sans-serif;
+            font-size: clamp(30px, 5vw, 60px);
+                          margin-bottom: 10px;
+            letter-spacing: -2px;
+}
+        .hero p {
+                      color: var(--text-muted);
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+        .filters {
+                      display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+                      background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: 600;
+}
+        .filter-btn.active {
+            background: var(--primary-dim);
+            border-color: var(--primary);
+                      color: var(--primary);
+        }
+        .container {
+                      max-width: 1300px; margin: 0 auto;
+                      padding: 0 5% 120px;
+}
+                  .grid {
+            display: grid;
+                          grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+                          }
+                  .card {
+                                background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+                      padding: 30px;
+                          position: relative;
+            transition: 0.4s;
+            overflow: hidden;
+                    }
+        .card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 30px rgba(0,242,255,0.1);
+            transform: translateY(-5px);
+}
+        .card-tier {
+                      position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+}
+        .card-tier::before {
+                      content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: inline-block;
+}
+        .card-number {
+                      font-size: 30px;
+            font-weight: 700;
+            margin: 40px 0 20px;
+            text-align: center;
+            letter-spacing: 2px;
+}
+        .card-footer {
+                      display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+}
+        .price {
+                      font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+            }
+        .btn-buy {
+                      background: var(--primary);
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+}
+        .btn-buy:hover {
+                      filter: brightness(1.2);
+            box-shadow: 0 0 20px var(--primary);
+        }
+    </style>
+      </head>
+      <body>
+          <nav>
+              <div class="logo">VIP NUMBERS</div>
+              <div class="nav-links">
+                  <a href="#">Catalogue</a>
+                  <a href="#">Contact</a>
+              </div>
+              <a href="https://wa.me/212638388885" class="btn-contact">WHATSAPP</a>
+          </nav>
+
+          <section class="hero">
+              <h1>ARAQAM VIP DISPONIBLES</h1>
+              <p>Choisissez votre numero et reservez-le en un clic.</p>
+          </section>
+
+          <div class="container">
+              <div class="filters">
+                  <button class="filter-btn active" onclick="filterCatalog('ALL')">TOUS</button>
+                  <button class="filter-btn" onclick="filterCatalog('DIAMOND')">DIAMOND (200 DH)</button>
+                  <button class="filter-btn" onclick="filterCatalog('PLATINUM')">PLATINUM (150 DH)</button>
+                  <button class="filter-btn" onclick="filterCatalog('GOLD')">GOLD (100 DH)</button>
+              </div>
+
+              <div class="grid" id="ngrid"></div>
+          </div>
+
+          <script>
+              const catalog = [
+{number: "0604050559", tier: "DIAMOND", price: "200 DH"},
+      {number: "0607031311", tier: "DIAMOND", price: "200 DH"},
+{number: "0605151512", tier: "DIAMOND", price: "200 DH"},
+{number: "0605050567", tier: "DIAMOND", price: "200 DH"},
+{number: "0608080854", tier: "DIAMOND", price: "200 DH"},
+{number: "0609090912", tier: "DIAMOND", price: "200 DH"},
+{number: "0601010187", tier: "DIAMOND", price: "200 DH"},
+{number: "0602020234", tier: "DIAMOND", price: "200 DH"},
+{number: "0603030398", tier: "DIAMOND", price: "200 DH"},
+{number: "0606060611", tier: "DIAMOND", price: "200 DH"},
+{number: "0600112233", tier: "PLATINUM", price: "150 DH"},
+{number: "0600445566", tier: "PLATINUM", price: "150 DH"},
+{number: "0600778899", tier: "PLATINUM", price: "150 DH"},
+{number: "0600123456", tier: "PLATINUM", price: "150 DH"},
+{number: "0600987654", tier: "PLATINUM", price: "150 DH"},
+{number: "0600554433", tier: "PLATINUM", price: "150 DH"},
+{number: "0600223344", tier: "PLATINUM", price: "150 DH"},
+{number: "0600887766", tier: "PLATINUM", price: "150 DH"},
+{number: "0600332211", tier: "PLATINUM", price: "150 DH"},
+{number: "0600665544", tier: "PLATINUM", price: "150 DH"},
+{number: "0600001111", tier: "GOLD", price: "100 DH"},
+{number: "0600002222", tier: "GOLD", price: "100 DH"},
+{number: "0600003333", tier: "GOLD", price: "100 DH"},
+{number: "0600004444", tier: "GOLD", price: "100 DH"},
+{number: "0600005555", tier: "GOLD", price: "100 DH"}
+        ];
+
+        function renderCatalog(items) {
+                      const grid = document.getElementById('ngrid');
+            grid.innerHTML = items.map(item => `
+                              <div class="card">
+                                  <div class="card-tier">${item.tier}</div>
+                                  <div class="card-number">${item.number}</div>
+                                  <div class="card-footer">
+                                      <div class="price">${item.price}</div>
+                                      <button class="btn-buy" onclick="window.location.href='https://wa.me/212638388885?text=Reservation%20du%20numero%20${item.number}'">RESERVER</button>
+
+                                  </div>
+                              </div>
+                          `).join('');
+        }
+
+        function filterCatalog(tier) {
+                      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            if (tier === 'ALL') {
+                renderCatalog(catalog);
+            } else {
+                renderCatalog(catalog.filter(item => item.tier === tier));
+            }
+        }
+
+        renderCatalog(catalog);
+    </script>
+      </body>
+      </html>
